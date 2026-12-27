@@ -1,0 +1,41 @@
+<p align="right">
+  <a href="https://www.maynoothuniversity.ie/"><img src="./figures/maynooth-university.png" width="104" alt="Universidade de Maynooth"></a>
+</p>
+
+<h3 align="center">O momento em que ele empunhou a varinha</h3>
+<div>
+  <img src="./figures/header-divider.svg" width="100%" height="16" alt="">
+</div>
+
+<p align="center">Xingyou Fang, Yuxin Fang, Yichen He, Yuxing Hua, Chuhao Hu</p>
+
+<p align="center">
+  <a href="../README.md"><strong>English</strong></a> &nbsp;·&nbsp; <a href="./README.zh-CN.md"><strong>简体中文</strong></a> &nbsp;·&nbsp; <strong>Português (Brasil)</strong>
+</p>
+
+## Galeria de modelos
+
+![Os nove personagens vistos de frente, de perfil e de costas](../Models/Characters_Showcase.png)
+
+![O Pomo de Ouro, duas varinhas, uma vassoura e o Vira-Tempo](../Models/Props_Showcase.png)
+
+## Scene01
+
+> Harry atravessa sozinho a parede que dá acesso à Plataforma 9¾, empurrando o carrinho de bagagem. Ao anoitecer, ele já está num barco com Rony e Hermione. Os três veem dois castelos no lago. Qual deles será Hogwarts?
+
+[![Harry na estação, a placa da Plataforma 9¾, a cabine do trem, a trilha na floresta, os três amigos no barco e a vista de Hogwarts](./figures/scene01.jpg)](../Scene01/Scene01_Video.mp4)
+
+<pre><a href="../Scene01/">Scene01/</a>
+├── <a href="../Scene01/Scene01_1.blend">Scene01_1.blend</a>
+├── <a href="../Scene01/Scene01_Video.mp4">Scene01_Video.mp4</a>
+└── <a href="../Scene01/Scene01_Subtitles.srt">Scene01_Subtitles.srt</a></pre>
+
+- `Scene01_1.blend` · 00:00–01:09.5 · Harry embarca no Expresso de Hogwarts e conhece Rony. Hermione aparece à porta da cabine e pergunta se eles viram o sapo de Neville.
+
+## Scene02
+
+## Scene03
+
+## Scene04
+
+## Scene05

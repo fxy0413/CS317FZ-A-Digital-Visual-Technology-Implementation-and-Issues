@@ -1,0 +1,41 @@
+<p align="right">
+  <a href="https://www.maynoothuniversity.ie/"><img src="./Readme/figures/maynooth-university.png" width="104" alt="Maynooth University"></a>
+</p>
+
+<h3 align="center">The Moment He Gripped the Wand</h3>
+<div>
+  <img src="./Readme/figures/header-divider.svg" width="100%" height="16" alt="">
+</div>
+
+<p align="center">Xingyou Fang, Yuxin Fang, Yichen He, Yuxing Hua, Chuhao Hu</p>
+
+<p align="center">
+  <strong>English</strong> &nbsp;·&nbsp; <a href="./Readme/README.zh-CN.md"><strong>简体中文</strong></a> &nbsp;·&nbsp; <a href="./Readme/README.pt-BR.md"><strong>Português (Brasil)</strong></a>
+</p>
+
+## Model Showcase
+
+![Front, side and back views of the nine character models](./Models/Characters_Showcase.png)
+
+![Five props including the Golden Snitch, two wands, a broomstick and the Time-Turner](./Models/Props_Showcase.png)
+
+## Scene01
+
+> Harry is on his own when he pushes his trolley through the wall to Platform 9¾. By nightfall, he’s sharing a boat with Ron and Hermione. Two castles shimmer on the lake. Which one is theirs?
+
+[![Harry at the station, the sign for Platform 9¾, the train compartment, the forest path, the three friends in a boat and their view of Hogwarts](./Readme/figures/scene01.jpg)](./Scene01/Scene01_Video.mp4)
+
+<pre><a href="./Scene01/">Scene01/</a>
+├── <a href="./Scene01/Scene01_1.blend">Scene01_1.blend</a>
+├── <a href="./Scene01/Scene01_Video.mp4">Scene01_Video.mp4</a>
+└── <a href="./Scene01/Scene01_Subtitles.srt">Scene01_Subtitles.srt</a></pre>
+
+- `Scene01_1.blend` · 00:00–01:09.5 · Harry meets Ron on the Hogwarts Express. Hermione stops at their compartment to ask if they’ve seen Neville’s toad.
+
+## Scene02
+
+## Scene03
+
+## Scene04
+
+## Scene05
