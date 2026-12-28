@@ -41,3 +41,18 @@
 ## Scene04
 
 ## Scene05
+
+> 残破的礼堂里，哈利与伏地魔隔着满地碎石举起魔杖。红光与绿光在半空相撞。光芒散去时，谁会握住老魔杖？
+
+[![礼堂对峙、伏地魔举杖、哈利出招、红绿咒语交锋、哈利接住老魔杖，以及三人在山巅看日出](./figures/scene05.jpg)](../Scene05/Scene05_Video.mp4)
+
+<pre><a href="../Scene05/">Scene05/</a>
+├── <a href="../Scene05/Scene05_1.blend">Scene05_1.blend</a>
+├── <a href="../Scene05/Scene05_2.blend">Scene05_2.blend</a>
+├── <a href="../Scene05/Scene05_Video.mp4">Scene05_Video.mp4</a>
+└── <a href="../Scene05/Scene05_Subtitles.srt">Scene05_Subtitles.srt</a></pre>
+
+- `Scene05_1.blend` · 00:00–01:30 · 两道咒语撞在一起，哈利稳住脚步，将魔杖向前一顶。老魔杖从伏地魔手中脱出，飞过礼堂，落进哈利伸出的手里。
+- `Scene05_2.blend` · 01:29–01:49 · 山巅上，哈利坐在赫敏和罗恩中间。三人望向湖对岸，朝阳从霍格沃茨旁的群山间升起。
+
+两个 Blender 工程均由原场景脚本和模型重建，音轨取自成片母版。视频保留了原版后期合成效果和英中双语字幕。

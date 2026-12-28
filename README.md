@@ -41,3 +41,18 @@
 ## Scene04
 
 ## Scene05
+
+> Across the ruined Great Hall, Harry and Voldemort raise their wands. A red spell meets a green one. When the light clears, whose hand will close around the Elder Wand?
+
+[![Harry and Voldemort in the ruined hall, the green and red spells, the collision, Harry catching the Elder Wand, and the three friends watching the sunrise](./Readme/figures/scene05.jpg)](./Scene05/Scene05_Video.mp4)
+
+<pre><a href="./Scene05/">Scene05/</a>
+├── <a href="./Scene05/Scene05_1.blend">Scene05_1.blend</a>
+├── <a href="./Scene05/Scene05_2.blend">Scene05_2.blend</a>
+├── <a href="./Scene05/Scene05_Video.mp4">Scene05_Video.mp4</a>
+└── <a href="./Scene05/Scene05_Subtitles.srt">Scene05_Subtitles.srt</a></pre>
+
+- `Scene05_1.blend` · 00:00–01:30 · Harry braces himself as the spells collide. The Elder Wand slips from Voldemort’s grasp and flies across the hall into Harry’s outstretched hand.
+- `Scene05_2.blend` · 01:29–01:49 · Harry sits between Hermione and Ron on the hilltop. Across the lake, the sun rises over Hogwarts.
+
+Both Blender projects were rebuilt from the original scene scripts and models. They use the soundtrack from the final master. The video retains the original compositing and bilingual subtitles.
