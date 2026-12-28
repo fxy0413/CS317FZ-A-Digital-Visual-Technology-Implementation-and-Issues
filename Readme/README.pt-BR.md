@@ -45,24 +45,13 @@
 <pre><a href="../Scene03/">Scene03/</a>
 ├── <a href="../Scene03/Scene03_1.blend">Scene03_1.blend</a>
 ├── <a href="../Scene03/Scene03_2.blend">Scene03_2.blend</a>
-├── <a href="../Scene03/Scene03_3.blend">Scene03_3.blend</a>
-├── <a href="../Scene03/Scene03_4.blend">Scene03_4.blend</a>
-├── <a href="../Scene03/Scene03_5.blend">Scene03_5.blend</a>
-├── <a href="../Scene03/Scene03_6.blend">Scene03_6.blend</a>
-├── <a href="../Scene03/Assets/">Assets/</a>
 ├── <a href="../Scene03/Scene03_Video.mp4">Scene03_Video.mp4</a>
 └── <a href="../Scene03/Scene03_Subtitles.srt">Scene03_Subtitles.srt</a></pre>
 
-- `Scene03_1.blend` · 00:00–00:11 · Harry entra em campo e vê um clarão dourado acima dos três aros.
-- `Scene03_2.blend` · 00:11–00:24 · O pomo passa pelos aros. Harry se inclina e vira a vassoura para segui-lo.
-- `Scene03_3.blend` · 00:24–00:26.333, 00:27.333–00:37 · Um feitiço violeta envolve a vassoura. Harry se segura com as duas mãos.
-- `Scene03_4.blend` · 00:26.333–00:27.333, 00:37–00:54 · Rony aponta para Harry. Hermione põe fogo na barra das vestes de Snape, que recua e esbarra em Quirrell.
-- `Scene03_5.blend` · 00:54–01:09 · Harry recupera o controle, mergulha e pega o pomo com a boca.
-- `Scene03_6.blend` · 01:09–01:24 · Harry pousa sob os aplausos dos amigos. O pomo sai da palma da mão dele e sobe pelo céu.
+- `Scene03_1.blend` · 00:00–00:37 · Harry passa pelos aros atrás do pomo de ouro. Um feitiço violeta envolve a vassoura, e Harry fica pendurado pelas mãos.
+- `Scene03_2.blend` · 00:37–01:24 · Hermione põe fogo na barra das vestes de Snape. Ao recuar, ele esbarra em Quirrell. Harry retoma o controle e mergulha para pegar o pomo.
 
-Baixe a pasta Scene03 inteira com o Git LFS e abra os seis planos no Blender 4.5 LTS. Mantenha a pasta Assets/ com o estádio compartilhado ao lado dos arquivos dos planos. Cada plano inclui o trecho correspondente da mixagem final. O MP4 tem legendas em inglês e chinês.
-
-Montagem · Em 00:26,333, após o quadro 56 de Scene03_3.blend, insira os quadros 101–124 de Scene03_4.blend. Em 00:27,333, retome o plano 3 no quadro 57. A partir de 00:37, use os quadros 1–100 e depois 125–432 do plano 4.
+Cada projeto do Blender inclui o estádio e o trecho correspondente da mixagem final. O vídeo tem legendas em inglês e chinês.
 
 ## Scene04
 

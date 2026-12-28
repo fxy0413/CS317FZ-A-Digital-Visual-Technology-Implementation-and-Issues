@@ -45,24 +45,13 @@
 <pre><a href="./Scene03/">Scene03/</a>
 ├── <a href="./Scene03/Scene03_1.blend">Scene03_1.blend</a>
 ├── <a href="./Scene03/Scene03_2.blend">Scene03_2.blend</a>
-├── <a href="./Scene03/Scene03_3.blend">Scene03_3.blend</a>
-├── <a href="./Scene03/Scene03_4.blend">Scene03_4.blend</a>
-├── <a href="./Scene03/Scene03_5.blend">Scene03_5.blend</a>
-├── <a href="./Scene03/Scene03_6.blend">Scene03_6.blend</a>
-├── <a href="./Scene03/Assets/">Assets/</a>
 ├── <a href="./Scene03/Scene03_Video.mp4">Scene03_Video.mp4</a>
 └── <a href="./Scene03/Scene03_Subtitles.srt">Scene03_Subtitles.srt</a></pre>
 
-- `Scene03_1.blend` · 00:00–00:11 · Three hoops rise above the pitch. Harry spots a glint of gold.
-- `Scene03_2.blend` · 00:11–00:24 · Harry banks past the hoops after the Snitch.
-- `Scene03_3.blend` · 00:24–00:26.333, 00:27.333–00:37 · A violet spell coils around the broom. Harry hangs on with both hands.
-- `Scene03_4.blend` · 00:26.333–00:27.333, 00:37–00:54 · Ron points to Harry. Hermione sets Snape’s robes alight, and Snape stumbles into Quirrell.
-- `Scene03_5.blend` · 00:54–01:09 · Harry steadies his broom, dives and catches the Snitch in his mouth.
-- `Scene03_6.blend` · 01:09–01:24 · Harry lands to cheers. The Snitch lifts from his palm and flies into the sky.
+- `Scene03_1.blend` · 00:00–00:37 · Harry chases the Golden Snitch through the hoops. A violet spell coils around his broom, leaving him hanging by both hands.
+- `Scene03_2.blend` · 00:37–01:24 · Hermione sets Snape’s robes on fire. As he recoils, he knocks Quirrell off balance. Harry regains control and dives for the Snitch.
 
-Open the six shots in Blender 4.5 LTS. Download the entire Scene03 folder with Git LFS and keep the shared stadium in Assets/ beside the shot files. Each shot includes its audio from the final mix. The MP4 has English and Chinese subtitles.
-
-Editing note · At 00:26.333, insert frames 101–124 of Scene03_4.blend after frame 56 of Scene03_3.blend. At 00:27.333, resume shot 3 at frame 57. At 00:37, play shot 4 in the order 1–100, then 125–432.
+Each Blender project includes the stadium and its part of the final mix. The video has English and Chinese subtitles.
 
 ## Scene04
 

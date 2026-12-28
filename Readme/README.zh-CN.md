@@ -45,24 +45,13 @@
 <pre><a href="../Scene03/">Scene03/</a>
 ├── <a href="../Scene03/Scene03_1.blend">Scene03_1.blend</a>
 ├── <a href="../Scene03/Scene03_2.blend">Scene03_2.blend</a>
-├── <a href="../Scene03/Scene03_3.blend">Scene03_3.blend</a>
-├── <a href="../Scene03/Scene03_4.blend">Scene03_4.blend</a>
-├── <a href="../Scene03/Scene03_5.blend">Scene03_5.blend</a>
-├── <a href="../Scene03/Scene03_6.blend">Scene03_6.blend</a>
-├── <a href="../Scene03/Assets/">Assets/</a>
 ├── <a href="../Scene03/Scene03_Video.mp4">Scene03_Video.mp4</a>
 └── <a href="../Scene03/Scene03_Subtitles.srt">Scene03_Subtitles.srt</a></pre>
 
-- `Scene03_1.blend` · 00:00–00:11 · 哈利飞进球场，三座球门上方闪过一道金光。
-- `Scene03_2.blend` · 00:11–00:24 · 飞贼掠过铜环，哈利压低身体转向追赶。
-- `Scene03_3.blend` · 00:24–00:26.333, 00:27.333–00:37 · 紫色咒语缠上扫帚，哈利靠双手悬在半空。
-- `Scene03_4.blend` · 00:26.333–00:27.333, 00:37–00:54 · 罗恩指向哈利。赫敏点燃斯内普的袍角，斯内普后退时撞到了奇洛。
-- `Scene03_5.blend` · 00:54–01:09 · 哈利稳住扫帚，瞄准俯冲，用嘴接住飞贼。
-- `Scene03_6.blend` · 01:09–01:24 · 哈利落地，伙伴们欢呼。飞贼从他掌心飞起，升向天空。
+- `Scene03_1.blend` · 00:00–00:37 · 哈利追着金色飞贼掠过球门。紫色咒语突然缠住扫帚，他只剩双手紧紧抓着木杆。
+- `Scene03_2.blend` · 00:37–01:24 · 赫敏点燃了斯内普的袍角。斯内普后退时撞到奇洛，哈利趁机稳住扫帚，俯冲接住飞贼。
 
-请用 Git LFS 下载完整的 Scene03 目录，用 Blender 4.5 LTS 打开六个镜头工程。共享球场放在与工程同级的 Assets/ 文件夹内。各镜头已内嵌对应的成片混音，MP4 已带英中双语字幕。
-
-剪辑说明 · 00:26.333 在 Scene03_3.blend 第 56 帧后插入 Scene03_4.blend 第 101–124 帧。00:27.333 从第 3 镜第 57 帧接回。00:37 起，第 4 镜依次使用第 1–100 帧和第 125–432 帧。
+两个 Blender 工程均已内嵌球场和对应的成片混音。视频带有英中双语字幕。
 
 ## Scene04
 
