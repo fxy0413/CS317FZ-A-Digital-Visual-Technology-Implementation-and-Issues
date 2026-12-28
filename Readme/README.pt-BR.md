@@ -41,3 +41,18 @@
 ## Scene04
 
 ## Scene05
+
+> Em meio às ruínas do Salão Principal, Harry e Voldemort erguem as varinhas. Um feitiço vermelho se choca com outro verde. Quando a luz se dissipa, quem vai empunhar a Varinha das Varinhas?
+
+[![O duelo no Salão Principal, os feitiços de Voldemort e Harry, a colisão dos feitiços, Harry segurando a Varinha das Varinhas e os três amigos ao amanhecer](./figures/scene05.jpg)](../Scene05/Scene05_Video.mp4)
+
+<pre><a href="../Scene05/">Scene05/</a>
+├── <a href="../Scene05/Scene05_1.blend">Scene05_1.blend</a>
+├── <a href="../Scene05/Scene05_2.blend">Scene05_2.blend</a>
+├── <a href="../Scene05/Scene05_Video.mp4">Scene05_Video.mp4</a>
+└── <a href="../Scene05/Scene05_Subtitles.srt">Scene05_Subtitles.srt</a></pre>
+
+- `Scene05_1.blend` · 00:00–01:30 · Harry firma os pés quando os feitiços se chocam. A Varinha das Varinhas escapa da mão de Voldemort, atravessa o salão e cai na mão estendida de Harry.
+- `Scene05_2.blend` · 01:29–01:49 · No alto da colina, Harry está sentado entre Hermione e Rony. Do outro lado do lago, o sol nasce entre as montanhas ao lado de Hogwarts.
+
+Os dois projetos do Blender foram reconstruídos a partir dos scripts e modelos originais, com o áudio da versão final. O vídeo mantém a composição original e as legendas em inglês e chinês.
