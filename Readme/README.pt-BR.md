@@ -27,10 +27,12 @@
 
 <pre><a href="../Scene01/">Scene01/</a>
 ├── <a href="../Scene01/Scene01_1.blend">Scene01_1.blend</a>
+├── <a href="../Scene01/Scene01_2.blend">Scene01_2.blend</a>
 ├── <a href="../Scene01/Scene01_Video.mp4">Scene01_Video.mp4</a>
 └── <a href="../Scene01/Scene01_Subtitles.srt">Scene01_Subtitles.srt</a></pre>
 
 - `Scene01_1.blend` · 00:00–01:09.5 · Harry embarca no Expresso de Hogwarts e conhece Rony. Hermione aparece à porta da cabine e pergunta se eles viram o sapo de Neville.
+- `Scene01_2.blend` · 01:09.5–02:19 · Os três amigos seguem pela trilha à luz de uma lanterna e chegam ao cais. O barco parte em direção ao castelo sem que ninguém reme.
 
 ## Scene02
 

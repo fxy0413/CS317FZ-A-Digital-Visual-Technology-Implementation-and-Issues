@@ -27,10 +27,12 @@
 
 <pre><a href="./Scene01/">Scene01/</a>
 ├── <a href="./Scene01/Scene01_1.blend">Scene01_1.blend</a>
+├── <a href="./Scene01/Scene01_2.blend">Scene01_2.blend</a>
 ├── <a href="./Scene01/Scene01_Video.mp4">Scene01_Video.mp4</a>
 └── <a href="./Scene01/Scene01_Subtitles.srt">Scene01_Subtitles.srt</a></pre>
 
 - `Scene01_1.blend` · 00:00–01:09.5 · Harry meets Ron on the Hogwarts Express. Hermione stops at their compartment to ask if they’ve seen Neville’s toad.
+- `Scene01_2.blend` · 01:09.5–02:19 · The three friends follow a lantern-lit path to the jetty and cross the lake in a boat that rows itself.
 
 ## Scene02
 
