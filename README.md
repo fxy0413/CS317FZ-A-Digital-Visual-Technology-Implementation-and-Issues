@@ -36,6 +36,21 @@
 
 ## Scene02
 
+> Professor Snape gives the class one rule. Cast without speaking. Harry can block a spell, but can he keep quiet when Snape raises his wand?
+
+[![Snape enters the classroom, Hermione and Ron practise, Harry waits alone, his first shield, Snape’s reaction and the silent block](./Readme/figures/scene02.jpg)](./Scene02/Scene02_Video.mp4)
+
+<pre><a href="./Scene02/">Scene02/</a>
+├── <a href="./Scene02/Scene02_1.blend">Scene02_1.blend</a>
+├── <a href="./Scene02/Scene02_2.blend">Scene02_2.blend</a>
+├── <a href="./Scene02/Scene02_Video.mp4">Scene02_Video.mp4</a>
+└── <a href="./Scene02/Scene02_Subtitles.srt">Scene02_Subtitles.srt</a></pre>
+
+- `Scene02_1.blend` · 00:00–00:41.542 · While Hermione and Ron practise in pairs, Harry sits alone. Snape offers to be his partner.
+- `Scene02_2.blend` · 00:41.542–01:24.333 · Harry shouts “Protego!” and blocks the spell. Snape gives him detention. On his next attempt, Harry raises the shield in silence.
+
+Both Blender projects include editable scenes and their part of the final mix. The MP4 includes the finished spell effects and English and Chinese subtitles.
+
 ## Scene03
 
 > Harry has the Golden Snitch in his sights when his broom bucks beneath him. From the stands, Hermione sees two wands pointed at Harry. Which one is keeping him in the air?

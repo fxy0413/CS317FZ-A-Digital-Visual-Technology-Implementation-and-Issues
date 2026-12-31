@@ -36,6 +36,21 @@
 
 ## Scene02
 
+> O professor Snape dá uma única instrução à turma. Ninguém pode dizer uma palavra ao lançar um feitiço. Harry sabe se defender, mas será que consegue ficar calado quando Snape ergue a varinha?
+
+[![Snape entra na sala, Hermione e Rony praticam, Harry espera sozinho, o primeiro escudo, a reação de Snape e a defesa silenciosa](./figures/scene02.jpg)](../Scene02/Scene02_Video.mp4)
+
+<pre><a href="../Scene02/">Scene02/</a>
+├── <a href="../Scene02/Scene02_1.blend">Scene02_1.blend</a>
+├── <a href="../Scene02/Scene02_2.blend">Scene02_2.blend</a>
+├── <a href="../Scene02/Scene02_Video.mp4">Scene02_Video.mp4</a>
+└── <a href="../Scene02/Scene02_Subtitles.srt">Scene02_Subtitles.srt</a></pre>
+
+- `Scene02_1.blend` · 00:00–00:41.542 · Enquanto Hermione e Rony praticam em dupla, Harry fica sozinho. Snape decide fazer dupla com ele.
+- `Scene02_2.blend` · 00:41.542–01:24.333 · Harry grita “Protego!” e bloqueia o feitiço. Por ter falado, recebe uma detenção. Na tentativa seguinte, ele conjura o escudo em silêncio.
+
+Cada projeto do Blender inclui as cenas editáveis e o trecho correspondente da mixagem final. O MP4 traz os efeitos mágicos finalizados e as legendas em inglês e chinês.
+
 ## Scene03
 
 > Harry está prestes a alcançar o pomo de ouro quando a vassoura dá um solavanco. Da arquibancada, Hermione vê duas varinhas apontadas para Harry. Qual delas está impedindo a queda dele?

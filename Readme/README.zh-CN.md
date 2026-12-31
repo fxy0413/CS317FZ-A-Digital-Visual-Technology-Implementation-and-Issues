@@ -36,6 +36,21 @@
 
 ## Scene02
 
+> 斯内普只提了一个要求，施咒时一个字也不许念。哈利能挡住咒语，可当斯内普亲自举起魔杖时，他能忍住不开口吗？
+
+[![斯内普走进教室、赫敏和罗恩练习、独坐的哈利、第一次格挡、斯内普的反应和无声格挡](./figures/scene02.jpg)](../Scene02/Scene02_Video.mp4)
+
+<pre><a href="../Scene02/">Scene02/</a>
+├── <a href="../Scene02/Scene02_1.blend">Scene02_1.blend</a>
+├── <a href="../Scene02/Scene02_2.blend">Scene02_2.blend</a>
+├── <a href="../Scene02/Scene02_Video.mp4">Scene02_Video.mp4</a>
+└── <a href="../Scene02/Scene02_Subtitles.srt">Scene02_Subtitles.srt</a></pre>
+
+- `Scene02_1.blend` · 00:00–00:41.542 · 赫敏和罗恩结对练习，哈利独自坐着。斯内普走过来，决定亲自和他搭档。
+- `Scene02_2.blend` · 00:41.542–01:24.333 · 哈利喊出“盔甲护身”，成功挡住咒语，却因为出了声被罚留堂。再试一次，他终于默默撑起了护盾。
+
+两个 Blender 工程均包含可编辑场景和对应的成片混音。MP4 保留了合成后的魔法特效和英中双语字幕。
+
 ## Scene03
 
 > 哈利眼看就要追上金色飞贼，扫帚却猛地一甩。看台上的赫敏发现，两根魔杖都指着哈利。究竟是谁在帮他？
